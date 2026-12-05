@@ -1,0 +1,37 @@
+# Concurrent bedside-camera and forehead-EEG recordings of REM sleep
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Concurrent bedside-camera and forehead-EEG recordings of REM sleep. This deposit contains 2 participant(s); 2 session label(s); 2 EEG recording(s); task(s): cgx. Source record: https://zenodo.org/records/23573704.
+Two nights of natural home sleep in one participant, recorded at the same time by the lucidcode INSPEC, a bedside infrared camera that detects rapid eye movements through the eyelids and runs its REM detection on the device, and a CGX Patch, a two-channel forehead EEG (AFz and Fp2 against Fp1, 500 Hz) with an accelerometer. The dataset contains:- the EEG recordings (EDF) and the camera logs (LSD), as recorded and exported- 130 camera snapshots as JPEG files, also embedded in the logs- automatic sleep staging in 30-second epochs from three scorers: ezscore ez6 (primary reference), ezscore ez6moe and DreamentoScorer- the text output of the analysis and the figures in the accompanying reportThe two devices have independent clocks that drift by about 6.5 seconds per hour. The README gives the fitted offset and drift for each night. No human scoring was performed, and no EOG or EMG was recorded. Night 2's staging is atypical: the scorers find little REM and ez6 finds none in the first five hours. The participant is the designer of the camera. The analysis code is available from the author on request.See README.md for the file formats, channel definitions and how the snapshots were taken
+
+This BIDS dataset contains 2 recordings (2 EDF) from 2 subject labels, 14.6 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Coder, Michael Paul. "Concurrent bedside-camera and forehead-EEG recordings of REM sleep". https://zenodo.org/records/23573704. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Concurrent bedside-camera and forehead-EEG recordings of REM sleep, https://doi.org/10.5281/zenodo.23573704 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.5281/zenodo.23912374
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: A self-experiment with no other participants, so no ethics review was sought.
+
+## At a glance
+
+- 2 participant(s); 2 session(s); 2 EEG recording(s); task(s): cgx; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).

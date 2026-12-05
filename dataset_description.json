@@ -1,0 +1,24 @@
+{
+  "Name": "Concurrent bedside-camera and forehead-EEG recordings of REM sleep",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Coder, Michael Paul"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.23573704",
+      "URL": "https://zenodo.org/records/23573704"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.23912374",
+    "https://zenodo.org/records/23573704"
+  ],
+  "EthicsApprovals": [
+    "A self-experiment with no other participants, so no ethics review was sought."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

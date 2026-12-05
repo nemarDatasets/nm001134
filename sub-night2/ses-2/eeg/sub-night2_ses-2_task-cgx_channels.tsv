@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+AFz	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+Fp2	EEG	uV	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+ImpAFz	EEG	kOhm	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+ImpFp2	EEG	kOhm	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+ACCX	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+ACCY	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500	good	n/a
+ACCZ	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500	good	n/a
