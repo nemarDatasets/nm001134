@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Concurrent bedside-camera and forehead-EEG recordings of REM sleep",
+  "description": "This dataset contains two nights of natural home sleep from a single participant, recorded concurrently with a bedside infrared camera (lucidcode INSPEC) that detects rapid eye movements through the eyelids and with a two-channel forehead EEG (CGX Patch, 500 Hz) with an accelerometer. It includes automatic sleep staging in 30-second epochs from three scorers and supports evaluation of contactless REM detection against EEG. The BIDS release is a signal-identical conversion of the original Zenodo record.",
+  "methods_description": "Two nights of home sleep were recorded in one participant with a CGX Patch forehead EEG (AFz and Fp2 referenced to Fp1, 500 Hz, plus accelerometer) and a bedside infrared camera that runs REM detection on the device. The two device clocks are independent and drift by about 6.5 seconds per hour. Sleep was staged automatically in 30-second epochs with ezscore ez6, ezscore ez6moe and DreamentoScorer. No EOG, EMG or human scoring was included.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Coder, Michael Paul": {
       "orcid": "0009-0000-2395-8113",
@@ -11,6 +16,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "REM sleep"
+    },
+    {
+      "term": "Sleep, REM",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+    },
+    {
+      "term": "Eye Movements",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005133"
+    },
+    {
+      "term": "infrared camera"
+    },
+    {
+      "term": "forehead EEG"
+    },
+    {
+      "term": "automatic sleep staging"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.23573704",
@@ -33,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Concurrent bedside-camera and forehead-EEG recordings of REM sleep",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "351 MB (3 files)"
   ],
@@ -50,30 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Two nights of natural home sleep from a single participant, recorded simultaneously with a bedside infrared camera (lucidcode INSPEC) that detects rapid eye movements through the eyelids, and a two-channel forehead EEG (CGX Patch, 500 Hz) with an accelerometer. The BIDS conversion contains the raw EDF EEG recordings. The upstream record also provides automatic sleep staging and camera logs. The data support evaluation of contactless REM detection against forehead EEG.",
-  "methods_description": "Participant slept at home for two nights. EEG was recorded with a CGX Patch (AFz and Fp2 referenced to Fp1, 500 Hz) with an accelerometer, alongside the lucidcode INSPEC infrared bedside camera, which runs REM detection on the device. The two devices have independent clocks that drift by about 6.5 s per hour. Automatic sleep staging used ezscore ez6, ezscore ez6moe and DreamentoScorer in 30-second epochs. No EOG or EMG was recorded and no human scoring was performed.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Sleep, REM",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
-    },
-    {
-      "term": "rapid eye movements"
-    },
-    {
-      "term": "infrared camera"
-    },
-    {
-      "term": "forehead EEG"
-    },
-    {
-      "term": "sleep staging"
-    }
-  ],
-  "source_hash": "83ff93289e33341cf3fc8fdb4bca8ef898fd058a4b0bf33d5f24d5b47da3f1a7"
+  "source_hash": "4cb31159d7d2ed0aaad5cacd5cbb386545f24143789a9622e77aa188d408634e"
 }
