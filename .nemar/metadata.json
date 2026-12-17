@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Concurrent bedside-camera and forehead-EEG recordings of REM sleep",
-  "description": "This dataset contains two nights of natural home sleep from a single participant, recorded concurrently with a bedside infrared camera (lucidcode INSPEC) that detects rapid eye movements through the eyelids and with a two-channel forehead EEG (CGX Patch, 500 Hz) with an accelerometer. It includes automatic sleep staging in 30-second epochs from three scorers and supports evaluation of contactless REM detection against EEG. The BIDS release is a signal-identical conversion of the original Zenodo record.",
-  "methods_description": "Two nights of home sleep were recorded in one participant with a CGX Patch forehead EEG (AFz and Fp2 referenced to Fp1, 500 Hz, plus accelerometer) and a bedside infrared camera that runs REM detection on the device. The two device clocks are independent and drift by about 6.5 seconds per hour. Sleep was staged automatically in 30-second epochs with ezscore ez6, ezscore ez6moe and DreamentoScorer. No EOG, EMG or human scoring was included.",
+  "description": "This dataset contains two nights of natural home sleep from a single participant, recorded concurrently with a bedside infrared camera (lucidcode INSPEC) that detects rapid eye movements through the eyelids, and a two-channel forehead EEG (CGX Patch, 500 Hz) with an accelerometer. It includes EEG recordings in EDF format and automatic 30-second sleep staging from three scorers. It supports evaluation of contactless REM detection against forehead EEG.",
+  "methods_description": "Two nights of home sleep were recorded simultaneously with the lucidcode INSPEC infrared camera, which runs REM detection on the device, and a CGX Patch forehead EEG (AFz and Fp2 referenced to Fp1, 500 Hz) with an accelerometer. The two devices have independent clocks that drift by about 6.5 seconds per hour. Sleep staging was automatic (ezscore ez6, ez6moe and DreamentoScorer); no human scoring, EOG or EMG was recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,10 @@
       "term": "EEG"
     },
     {
-      "term": "REM sleep"
+      "term": "Sleep, REM",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
       "term": "Sleep, REM",
@@ -29,12 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
-      "term": "Eye Movements",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005133"
+      "term": "infrared camera"
     },
     {
-      "term": "infrared camera"
+      "term": "rapid eye movements"
     },
     {
       "term": "forehead EEG"
@@ -75,9 +76,11 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4cb31159d7d2ed0aaad5cacd5cbb386545f24143789a9622e77aa188d408634e"
+  "source_hash": "b35880b44fb59e9fb2b79f7f7f579bd806a724f57f223e07a9b14ab158e9a405"
 }
