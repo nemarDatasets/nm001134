@@ -19,6 +19,6 @@
   "EthicsApprovals": [
     "A self-experiment with no other participants, so no ethics review was sought."
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
