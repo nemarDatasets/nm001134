@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.23573704",
-      "URL": "https://zenodo.org/records/23573704"
+      "URL": "https://zenodo.org/records/23573704",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -19,6 +20,6 @@
   "EthicsApprovals": [
     "A self-experiment with no other participants, so no ethics review was sought."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

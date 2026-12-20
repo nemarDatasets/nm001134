@@ -1,3 +1,9 @@
+1.0.4	2026-12-20
+  - Rewrote README: removed generic converter boilerplate and the BrainVision claim (recordings are EDF).
+  - README now states subject, session, recording, channel and sampling counts, and the event/marker status.
+  - Replaced abridged LICENSE with the official NEMAR CC-BY-4.0 text.
+  - SourceDatasets now pins the upstream Zenodo record version (1) for 10.5281/zenodo.23573704.
+
 1.0.3 2026-12-17
   - Generated derivatives/neuralreport/ via neural_report_qc.
 
