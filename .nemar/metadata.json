@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Concurrent bedside-camera and forehead-EEG recordings of REM sleep",
-  "description": "This dataset contains two nights of natural home sleep from a single participant, recorded concurrently with a bedside infrared camera (lucidcode INSPEC) that detects rapid eye movements through the eyelids, and a two-channel forehead EEG (CGX Patch, 500 Hz) with an accelerometer. It includes EEG recordings in EDF format and automatic 30-second sleep staging from three scorers. It supports evaluation of contactless REM detection against forehead EEG.",
-  "methods_description": "Two nights of home sleep were recorded simultaneously with the lucidcode INSPEC infrared camera, which runs REM detection on the device, and a CGX Patch forehead EEG (AFz and Fp2 referenced to Fp1, 500 Hz) with an accelerometer. The two devices have independent clocks that drift by about 6.5 seconds per hour. Sleep staging was automatic (ezscore ez6, ez6moe and DreamentoScorer); no human scoring, EOG or EMG was recorded.",
+  "description": "This dataset contains two nights of natural home sleep recorded from a single participant in a self-experiment. A two-channel forehead EEG (CGX Patch, 500 Hz, with accelerometer) was recorded at the same time as a bedside infrared camera (lucidcode INSPEC) that detects REM eye movements. This BIDS raw deposit holds only the EEG recordings, about 14.6 hours in total. The camera logs and sleep-staging outputs are in the upstream Zenodo record.",
+  "methods_description": "Two nights of home sleep were recorded with a two-channel forehead EEG (CGX Patch; AFz and Fp2 referenced to Fp1; 500 Hz) that also provides electrode impedance and three-axis accelerometer channels. A bedside infrared camera (lucidcode INSPEC) recorded in parallel. The EEG was stored as EDF. No EOG, EMG, ECG or trigger channels were recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,16 +32,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
-      "term": "infrared camera"
-    },
-    {
-      "term": "rapid eye movements"
-    },
-    {
       "term": "forehead EEG"
     },
     {
-      "term": "automatic sleep staging"
+      "term": "infrared camera"
+    },
+    {
+      "term": "eye movements"
+    },
+    {
+      "term": "home sleep recording"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b35880b44fb59e9fb2b79f7f7f579bd806a724f57f223e07a9b14ab158e9a405"
+  "source_hash": "1aab344e45b8a6768541d529f4bc3ea702a9b7dd1cfb8b5ff83055ef7bff398d"
 }
