@@ -27,7 +27,7 @@ There are no `*_events.tsv` tables and no trigger channel in this deposit (`Trig
 
 Upstream record: Concurrent bedside-camera and forehead-EEG recordings of REM sleep, https://zenodo.org/records/23573704 (DOI 10.5281/zenodo.23573704, Zenodo version 1, CC-BY-4.0), retrieved 2026-12-05.
 
-Associated publication: https://doi.org/10.5281/zenodo.23912374
+Associated preprint: Zenodo record 23912374 ("Contactless real-time detection of REM eye movements with a bedside infrared camera, recorded in parallel with forehead EEG: a feasibility study"), linked in dataset_description.json ReferencesAndLinks.
 
 Citation: Coder, Michael Paul. "Concurrent bedside-camera and forehead-EEG recordings of REM sleep". https://zenodo.org/records/23573704
 
