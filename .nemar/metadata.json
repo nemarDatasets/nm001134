@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Concurrent bedside-camera and forehead-EEG recordings of REM sleep",
-  "description": "This dataset contains two nights of natural home sleep recorded from a single participant in a self-experiment. A two-channel forehead EEG (CGX Patch, 500 Hz, with accelerometer) was recorded at the same time as a bedside infrared camera (lucidcode INSPEC) that detects REM eye movements. This BIDS raw deposit holds only the EEG recordings, about 14.6 hours in total. The camera logs and sleep-staging outputs are in the upstream Zenodo record.",
-  "methods_description": "Two nights of home sleep were recorded with a two-channel forehead EEG (CGX Patch; AFz and Fp2 referenced to Fp1; 500 Hz) that also provides electrode impedance and three-axis accelerometer channels. A bedside infrared camera (lucidcode INSPEC) recorded in parallel. The EEG was stored as EDF. No EOG, EMG, ECG or trigger channels were recorded.",
+  "description": "This dataset contains two nights of natural home sleep from a single participant (a self-experiment), recorded with a two-channel forehead EEG (CGX Patch, 500 Hz, with accelerometer) while a bedside infrared camera recorded in parallel. It is the BIDS-formatted EEG portion of an upstream Zenodo record and supports work on contactless detection of REM eye movements. Camera logs and sleep-staging files are not included here.",
+  "methods_description": "Two nights of home sleep were recorded with a CGX Patch forehead EEG (AFz and Fp2 referenced to Fp1, 500 Hz, electrode impedance channels and a 3-axis accelerometer) stored as EDF. A lucidcode INSPEC bedside infrared camera recorded eye-movement activity concurrently. No EOG, EMG, ECG or trigger channels were recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,9 +27,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
     },
     {
-      "term": "Sleep, REM",
+      "term": "Sleep",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012895"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
       "term": "forehead EEG"
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1aab344e45b8a6768541d529f4bc3ea702a9b7dd1cfb8b5ff83055ef7bff398d"
+  "source_hash": "3cab78471824cf221638754ea84b4eb91568a35fb6572e2707178ad33af9bbca"
 }
